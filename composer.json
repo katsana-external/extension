@@ -27,17 +27,17 @@
         }
     },
     "require": {
-        "php": "^8.0",
-        "orchestra/contracts": "7.x-dev",
-        "orchestra/memory": "7.x-dev",
-        "orchestra/support": "7.x-dev"
+        "php": "^8.1",
+        "orchestra/contracts": "8.x-dev",
+        "orchestra/memory": "8.x-dev",
+        "orchestra/support": "8.x-dev"
     },
     "require-dev": {
-        "orchestra/testbench": "^7.0"
+        "orchestra/testbench": "^8.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "7.0-dev"
+            "dev-master": "8.0-dev"
         }
     },
     "config": {
